@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "description": "Colors of the first 13 cats of the cat paper, one per instrument color used by the home templates (assets/sample_projects). Opening a template draws each stroke with the cat of its instrument.",
+  "notes": {
+    "index": "Position of the cat in VOICES (ui/custom/cat/Voices.kt); its color there must stay the same as here.",
+    "color": "#RRGGBB line color of the cat, identical to the instrument's color in instrument_color_map.json.",
+    "instrumentId": "Template strokes with this instrument are drawn by this cat."
+  },
+  "cats": [
+    {
+      "index": 0,
+      "name": "Mướp",
+      "color": "#E89E09",
+      "instrumentId": "SF_MARIMBA",
+      "instrumentName": "SF Marimba"
+    },
+    {
+      "index": 1,
+      "name": "Mun",
+      "color": "#33312B",
+      "instrumentId": "SF_BASS",
+      "instrumentName": "SF Bass"
+    },
+    {
+      "index": 2,
+      "name": "Mimi",
+      "color": "#D4F6F2",
+      "instrumentId": "SF_BANK_0_PROGRAM_56",
+      "instrumentName": "SF Trumpet"
+    },
+    {
+      "index": 3,
+      "name": "Xám",
+      "color": "#4CD9E8",
+      "instrumentId": "SF_BANK_0_PROGRAM_22",
+      "instrumentName": "SF Harmonica"
+    },
+    {
+      "index": 4,
+      "name": "Axel",
+      "color": "#00939F",
+      "instrumentId": "SF_BANK_0_PROGRAM_16",
+      "instrumentName": "SF Tonewheel Organ"
+    },
+    {
+      "index": 5,
+      "name": "Bông",
+      "color": "#8277DB",
+      "instrumentId": "SF_SOFT_KEY",
+      "instrumentName": "SF Soft Key"
+    },
+    {
+      "index": 6,
+      "name": "Mochi",
+      "color": "#9B4D44",
+      "instrumentId": "SF_BANK_0_PROGRAM_13",
+      "instrumentName": "SF Xylophone"
+    },
+    {
+      "index": 7,
+      "name": "Miu",
+      "color": "#67BDBD",
+      "instrumentId": "SF_BANK_0_PROGRAM_21",
+      "instrumentName": "SF Accordion"
+    },
+    {
+      "index": 8,
+      "name": "Gừng",
+      "color": "#F4BE82",
+      "instrumentId": "SF_EIGHT_BIT",
+      "instrumentName": "SF 8 bit"
+    },
+    {
+      "index": 9,
+      "name": "Kem",
+      "color": "#8BC34A",
+      "instrumentId": "SF_PLUCK",
+      "instrumentName": "SF Pluck"
+    },
+    {
+      "index": 10,
+      "name": "Tôm",
+      "color": "#FFD59B",
+      "instrumentId": "SF_BANK_0_PROGRAM_9",
+      "instrumentName": "SF Glockenspiel"
+    },
+    {
+      "index": 11,
+      "name": "Sữa",
+      "color": "#85BEE8",
+      "instrumentId": "SF_CHIME",
+      "instrumentName": "SF Chime"
+    },
+    {
+      "index": 12,
+      "name": "Mây",
+      "color": "#C1F3D6",
+      "instrumentId": "SF_BANK_0_PROGRAM_81",
+      "instrumentName": "SF Saw Lead"
+    }
+  ]
+}
