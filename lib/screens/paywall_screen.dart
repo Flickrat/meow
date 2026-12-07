@@ -457,7 +457,7 @@ class _PaywallScreenState extends State<PaywallScreen>
                               const Text('•', style: TextStyle(color: Colors.white38)),
                               TextButton(
                                 onPressed: () => _openUrl(
-                                  'https://sites.google.com/view/app-sens-ffh-red-tool/home',
+                                  'https://drawcat.apppage.net/privacy-policy',
                                 ),
                                 child: Text(
                                   l10n.privacyPolicy,
