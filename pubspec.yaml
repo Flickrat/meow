@@ -1,7 +1,7 @@
 name: draw_cat_melody
 description: "Draw Cat Sound: Music Meow — Draw cute cats and hear them sing your drawings!"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.11.0
